@@ -1,0 +1,1300 @@
+{
+  "generated_at": "2026-12-06T17:19:25.211920+00:00",
+  "video_files_included": false,
+  "notes": "Russian descriptions are original demo summaries. Age categories are demo filter values, not official certificates. TVmaze factual data: CC BY-SA; images retain their owners rights.",
+  "genres": {
+    "drama": "Драма",
+    "komediya": "Комедия",
+    "kriminal": "Криминал",
+    "triller": "Триллер",
+    "fantastika": "Фантастика",
+    "priklyucheniya": "Приключения",
+    "fentezi": "Фэнтези",
+    "uzhasy": "Ужасы",
+    "melodrama": "Мелодрама",
+    "boevik": "Боевик",
+    "semejnyj": "Семейный",
+    "animaciya": "Анимация",
+    "detektiv": "Детектив"
+  },
+  "titles": [
+    {
+      "slug": "istoriya-igr",
+      "title": "История игрушек",
+      "original_title": "Toy Story",
+      "type": "movie",
+      "release_year": 1995,
+      "end_year": null,
+      "age_rating": 0,
+      "description": "Игрушки мальчика Энди оживают в отсутствие людей. Появление космического рейнджера Базза меняет привычную жизнь ковбоя Вуди и становится началом неожиданной дружбы.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "komediya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "John Lasseter"
+      ],
+      "actors": [
+        "Jeff Pidgeon",
+        "John Morris",
+        "Annie Potts",
+        "Tim Allen",
+        "John Ratzenberger",
+        "Sarah Freeman"
+      ],
+      "poster_path": "posters/demo/istoriya-igr.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/toy-story"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "v-poiskah-nemo",
+      "title": "В поисках Немо",
+      "original_title": "Finding Nemo",
+      "type": "movie",
+      "release_year": 2003,
+      "end_year": null,
+      "age_rating": 0,
+      "description": "Осторожный Марлин отправляется через океан на поиски сына. Вместе с забывчивой Дори он знакомится с обитателями моря и учится доверять окружающим.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "priklyucheniya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Andrew Stanton"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/v-poiskah-nemo.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/finding-nemo"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "supersemejka",
+      "title": "Суперсемейка",
+      "original_title": "The Incredibles",
+      "type": "movie",
+      "release_year": 2004,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Семья супергероев пытается вести обычную жизнь. Когда появляется новая угроза, родителям и детям приходится объединить свои способности.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "boevik"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Brad Bird"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/supersemejka.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/the-incredibles"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "ratatuj",
+      "title": "Рататуй",
+      "original_title": "Ratatouille",
+      "type": "movie",
+      "release_year": 2007,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Крысёнок Реми мечтает стать поваром и оказывается на кухне парижского ресторана. Необычный союз с молодым работником помогает ему приблизиться к мечте.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "komediya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Brad Bird",
+        "Jan Pinkava"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/ratatuj.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/ratatouille"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "vall-i",
+      "title": "ВАЛЛ·И",
+      "original_title": "WALL-E",
+      "type": "movie",
+      "release_year": 2008,
+      "end_year": null,
+      "age_rating": 0,
+      "description": "Маленький робот убирает оставленный людьми мусор на Земле. Встреча с исследовательским роботом Евой отправляет его в путешествие за пределы привычного мира.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "fantastika"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Andrew Stanton"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/vall-i.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/wall-e"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "vverh",
+      "title": "Вверх",
+      "original_title": "Up",
+      "type": "movie",
+      "release_year": 2009,
+      "end_year": null,
+      "age_rating": 0,
+      "description": "Пожилой Карл поднимает свой дом в воздух с помощью воздушных шаров. Вместе с юным попутчиком он отправляется к водопаду, о котором мечтал много лет.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "priklyucheniya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Pete Docter",
+        "Bob Peterson"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/vverh.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/up"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "golovolomka",
+      "title": "Головоломка",
+      "original_title": "Inside Out",
+      "type": "movie",
+      "release_year": 2015,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "После переезда жизнь Райли меняется. Её эмоции пытаются разобраться в новых обстоятельствах и сохранить важные для девочки воспоминания.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "komediya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Pete Docter"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/golovolomka.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/inside-out"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "tajna-koko",
+      "title": "Тайна Коко",
+      "original_title": "Coco",
+      "type": "movie",
+      "release_year": 2017,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Мигель мечтает заниматься музыкой вопреки семейному запрету. Необычное путешествие помогает ему узнать историю предков и понять ценность памяти.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "fentezi"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Lee Unkrich",
+        "Adrian Molina"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/tajna-koko.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/coco"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "dusha",
+      "title": "Душа",
+      "original_title": "Soul",
+      "type": "movie",
+      "release_year": 2020,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Джазовый музыкант Джо получает долгожданный шанс выступить на сцене. Неожиданное приключение заставляет его по-новому посмотреть на повседневную жизнь.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "fentezi"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Pete Docter"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/dusha.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/soul"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "luka",
+      "title": "Лука",
+      "original_title": "Luca",
+      "type": "movie",
+      "release_year": 2021,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Два друга проводят лето в итальянском приморском городке. Они мечтают о свободе и приключениях, скрывая от местных жителей необычный секрет.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "priklyucheniya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Enrico Casarosa"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/luka.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/luca"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "ya-krasneyu",
+      "title": "Я краснею",
+      "original_title": "Turning Red",
+      "type": "movie",
+      "release_year": 2022,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "Подросток Мэй пытается совместить ожидания семьи и собственные интересы. Сильные эмоции неожиданно превращают её в большую красную панду.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "komediya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Domee Shi"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/ya-krasneyu.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/turning-red"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "elementarno",
+      "title": "Элементарно",
+      "original_title": "Elemental",
+      "type": "movie",
+      "release_year": 2023,
+      "end_year": null,
+      "age_rating": 6,
+      "description": "В городе, где живут представители разных стихий, знакомятся огненная Эмбер и водяной Уэйд. Дружба помогает им лучше понять друг друга и свои желания.",
+      "genres": [
+        "animaciya",
+        "semejnyj",
+        "fentezi"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Peter Sohn"
+      ],
+      "actors": [],
+      "poster_path": "posters/demo/elementarno.jpg",
+      "sources": [
+        "https://www.pixar.com/feature-films/",
+        "https://movies.disney.com/elemental"
+      ],
+      "seasons": []
+    },
+    {
+      "slug": "sherlok",
+      "title": "Шерлок",
+      "original_title": "Sherlock",
+      "type": "series",
+      "release_year": 2010,
+      "end_year": 2017,
+      "age_rating": 16,
+      "description": "Современный Лондон становится местом расследований Шерлока Холмса и Джона Ватсона. Герои раскрывают преступления, сопоставляя незаметные для окружающих детали.",
+      "genres": [
+        "drama",
+        "kriminal",
+        "detektiv"
+      ],
+      "countries": [
+        [
+          "GB",
+          "Великобритания"
+        ]
+      ],
+      "directors": [],
+      "actors": [
+        "Benedict Cumberbatch",
+        "Martin Freeman"
+      ],
+      "poster_path": "posters/demo/sherlok.jpg",
+      "sources": [
+        "https://www.tvmaze.com/shows/335/sherlock",
+        "https://www.tvmaze.com/api#licensing"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "A Study in Pink",
+              "release_date": "2010-07-25"
+            },
+            {
+              "number": 2,
+              "name": "The Blind Banker",
+              "release_date": "2010-08-01"
+            },
+            {
+              "number": 3,
+              "name": "The Great Game",
+              "release_date": "2010-08-08"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "A Scandal in Belgravia",
+              "release_date": "2012-01-01"
+            },
+            {
+              "number": 2,
+              "name": "The Hounds of Baskerville",
+              "release_date": "2012-01-08"
+            },
+            {
+              "number": 3,
+              "name": "The Reichenbach Fall",
+              "release_date": "2012-01-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tma",
+      "title": "Тьма",
+      "original_title": "Dark",
+      "type": "series",
+      "release_year": 2017,
+      "end_year": 2020,
+      "age_rating": 18,
+      "description": "Исчезновение ребёнка в небольшом немецком городе связывает судьбы нескольких семей. Расследование постепенно открывает события, выходящие за пределы одного поколения.",
+      "genres": [
+        "drama",
+        "fantastika"
+      ],
+      "countries": [
+        [
+          "DE",
+          "Германия"
+        ]
+      ],
+      "directors": [],
+      "actors": [
+        "Louis Hofmann",
+        "Karoline Eichhorn",
+        "Stephan Kampwirth",
+        "Maja Schöne",
+        "Lisa Vicari",
+        "Jördis Triebel"
+      ],
+      "poster_path": "posters/demo/tma.jpg",
+      "sources": [
+        "https://www.tvmaze.com/shows/17861/dark",
+        "https://www.tvmaze.com/api#licensing"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Geheimnisse",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 2,
+              "name": "Lügen",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 3,
+              "name": "Gestern und Heute",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 4,
+              "name": "Doppelleben",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 5,
+              "name": "Wahrheiten",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 6,
+              "name": "Sic Mundus Creatus Est",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 7,
+              "name": "Kreuzwege",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 8,
+              "name": "Was man sät, das wird man ernten",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 9,
+              "name": "Alles ist jetzt",
+              "release_date": "2017-12-01"
+            },
+            {
+              "number": 10,
+              "name": "Alpha und Omega",
+              "release_date": "2017-12-01"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Anfänge und Enden",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 2,
+              "name": "Dunkle Materie",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 3,
+              "name": "Gespenster",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 4,
+              "name": "Die Reisenden",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 5,
+              "name": "Vom Suchen und Finden",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 6,
+              "name": "Ein unendlicher Kreis",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 7,
+              "name": "Der weiße Teufel",
+              "release_date": "2019-06-21"
+            },
+            {
+              "number": 8,
+              "name": "Enden und Anfänge",
+              "release_date": "2019-06-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ochen-strannye-dela",
+      "title": "Очень странные дела",
+      "original_title": "Stranger Things",
+      "type": "series",
+      "release_year": 2016,
+      "end_year": 2025,
+      "age_rating": 16,
+      "description": "После исчезновения друга дети из небольшого города сталкиваются с секретными экспериментами. Помочь в поисках может необычная девочка со сверхъестественными способностями.",
+      "genres": [
+        "drama",
+        "uzhasy",
+        "fantastika"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [],
+      "actors": [
+        "Winona Ryder",
+        "Caleb McLaughlin",
+        "Finn Wolfhard",
+        "Gaten Matarazzo",
+        "Natalia Dyer",
+        "David Harbour"
+      ],
+      "poster_path": "posters/demo/ochen-strannye-dela.jpg",
+      "sources": [
+        "https://www.tvmaze.com/shows/2993/stranger-things",
+        "https://www.tvmaze.com/api#licensing"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Chapter One: The Vanishing of Will Byers",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 2,
+              "name": "Chapter Two: The Weirdo on Maple Street",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 3,
+              "name": "Chapter Three: Holly, Jolly",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 4,
+              "name": "Chapter Four: The Body",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 5,
+              "name": "Chapter Five: The Flea and the Acrobat",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 6,
+              "name": "Chapter Six: The Monster",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 7,
+              "name": "Chapter Seven: The Bathtub",
+              "release_date": "2016-07-15"
+            },
+            {
+              "number": 8,
+              "name": "Chapter Eight: The Upside Down",
+              "release_date": "2016-07-15"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Chapter One: MADMAX",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 2,
+              "name": "Chapter Two: Trick or Treat, Freak",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 3,
+              "name": "Chapter Three: The Pollywog",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 4,
+              "name": "Chapter Four: Will the Wise",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 5,
+              "name": "Chapter Five: Dig Dug",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 6,
+              "name": "Chapter Six: The Spy",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 7,
+              "name": "Chapter Seven: The Lost Sister",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 8,
+              "name": "Chapter Eight: The Mind Flayer",
+              "release_date": "2017-10-27"
+            },
+            {
+              "number": 9,
+              "name": "Chapter Nine: The Gate",
+              "release_date": "2017-10-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "druzya",
+      "title": "Друзья",
+      "original_title": "Friends",
+      "type": "series",
+      "release_year": 1994,
+      "end_year": 2004,
+      "age_rating": 16,
+      "description": "Шестеро друзей живут в Нью-Йорке, строят отношения и ищут своё место в жизни. Повседневные трудности они преодолевают с юмором и поддержкой друг друга.",
+      "genres": [
+        "komediya",
+        "melodrama"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [],
+      "actors": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Matt LeBlanc",
+        "Matthew Perry",
+        "David Schwimmer"
+      ],
+      "poster_path": "posters/demo/druzya.jpg",
+      "sources": [
+        "https://www.tvmaze.com/shows/431/friends",
+        "https://www.tvmaze.com/api#licensing"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "The One Where Monica Gets a Roommate",
+              "release_date": "1994-09-22"
+            },
+            {
+              "number": 2,
+              "name": "The One With the Sonogram at the End",
+              "release_date": "1994-09-29"
+            },
+            {
+              "number": 3,
+              "name": "The One With the Thumb",
+              "release_date": "1994-10-06"
+            },
+            {
+              "number": 4,
+              "name": "The One With George Stephanopoulos",
+              "release_date": "1994-10-13"
+            },
+            {
+              "number": 5,
+              "name": "The One With the East German Laundry Detergent",
+              "release_date": "1994-10-20"
+            },
+            {
+              "number": 6,
+              "name": "The One With the Butt",
+              "release_date": "1994-10-27"
+            },
+            {
+              "number": 7,
+              "name": "The One With the Blackout",
+              "release_date": "1994-11-03"
+            },
+            {
+              "number": 8,
+              "name": "The One Where Nana Dies Twice",
+              "release_date": "1994-11-10"
+            },
+            {
+              "number": 9,
+              "name": "The One Where Underdog Gets Away",
+              "release_date": "1994-11-17"
+            },
+            {
+              "number": 10,
+              "name": "The One With the Monkey",
+              "release_date": "1994-12-15"
+            },
+            {
+              "number": 11,
+              "name": "The One With Mrs. Bing",
+              "release_date": "1995-01-05"
+            },
+            {
+              "number": 12,
+              "name": "The One With the Dozen Lasagnas",
+              "release_date": "1995-01-12"
+            },
+            {
+              "number": 13,
+              "name": "The One With the Boobies",
+              "release_date": "1995-01-19"
+            },
+            {
+              "number": 14,
+              "name": "The One With the Candy Hearts",
+              "release_date": "1995-02-09"
+            },
+            {
+              "number": 15,
+              "name": "The One With the Stoned Guy",
+              "release_date": "1995-02-16"
+            },
+            {
+              "number": 16,
+              "name": "The One With Two Parts, Part 1",
+              "release_date": "1995-02-23"
+            },
+            {
+              "number": 17,
+              "name": "The One With Two Parts, Part 2",
+              "release_date": "1995-02-23"
+            },
+            {
+              "number": 18,
+              "name": "The One With All the Poker",
+              "release_date": "1995-03-02"
+            },
+            {
+              "number": 19,
+              "name": "The One Where the Monkey Gets Away",
+              "release_date": "1995-03-09"
+            },
+            {
+              "number": 20,
+              "name": "The One With the Evil Orthodontist",
+              "release_date": "1995-04-06"
+            },
+            {
+              "number": 21,
+              "name": "The One With the Fake Monica",
+              "release_date": "1995-04-27"
+            },
+            {
+              "number": 22,
+              "name": "The One With the Ick Factor",
+              "release_date": "1995-05-04"
+            },
+            {
+              "number": 23,
+              "name": "The One With the Birth",
+              "release_date": "1995-05-11"
+            },
+            {
+              "number": 24,
+              "name": "The One Where Rachel Finds Out",
+              "release_date": "1995-05-18"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "The One With Ross's New Girlfriend",
+              "release_date": "1995-09-21"
+            },
+            {
+              "number": 2,
+              "name": "The One With the Breast Milk",
+              "release_date": "1995-09-28"
+            },
+            {
+              "number": 3,
+              "name": "The One Where Heckles Dies",
+              "release_date": "1995-10-05"
+            },
+            {
+              "number": 4,
+              "name": "The One With Phoebe's Husband",
+              "release_date": "1995-10-12"
+            },
+            {
+              "number": 5,
+              "name": "The One With Five Steaks and an Eggplant",
+              "release_date": "1995-10-19"
+            },
+            {
+              "number": 6,
+              "name": "The One With the Baby on the Bus",
+              "release_date": "1995-11-02"
+            },
+            {
+              "number": 7,
+              "name": "The One Where Ross Finds Out",
+              "release_date": "1995-11-09"
+            },
+            {
+              "number": 8,
+              "name": "The One With the List",
+              "release_date": "1995-11-16"
+            },
+            {
+              "number": 9,
+              "name": "The One With Phoebe's Dad",
+              "release_date": "1995-12-14"
+            },
+            {
+              "number": 10,
+              "name": "The One With Russ",
+              "release_date": "1996-01-04"
+            },
+            {
+              "number": 11,
+              "name": "The One With the Lesbian Wedding",
+              "release_date": "1996-01-18"
+            },
+            {
+              "number": 12,
+              "name": "The One After the Superbowl, Part 1",
+              "release_date": "1996-01-28"
+            },
+            {
+              "number": 13,
+              "name": "The One After the Superbowl, Part 2",
+              "release_date": "1996-01-28"
+            },
+            {
+              "number": 14,
+              "name": "The One With the Prom Video",
+              "release_date": "1996-02-01"
+            },
+            {
+              "number": 15,
+              "name": "The One Where Ross and Rachel... You Know",
+              "release_date": "1996-02-08"
+            },
+            {
+              "number": 16,
+              "name": "The One Where Joey Moves Out",
+              "release_date": "1996-02-15"
+            },
+            {
+              "number": 17,
+              "name": "The One Where Eddie Moves In",
+              "release_date": "1996-02-22"
+            },
+            {
+              "number": 18,
+              "name": "The One Where Dr. Ramoray Dies",
+              "release_date": "1996-03-21"
+            },
+            {
+              "number": 19,
+              "name": "The One Where Eddie Won't Go",
+              "release_date": "1996-03-28"
+            },
+            {
+              "number": 20,
+              "name": "The One Where Old Yeller Dies",
+              "release_date": "1996-04-04"
+            },
+            {
+              "number": 21,
+              "name": "The One With the Bullies",
+              "release_date": "1996-04-25"
+            },
+            {
+              "number": 22,
+              "name": "The One With the Two Parties",
+              "release_date": "1996-05-02"
+            },
+            {
+              "number": 23,
+              "name": "The One With the Chicken Pox",
+              "release_date": "1996-05-09"
+            },
+            {
+              "number": 24,
+              "name": "The One With Barry and Mindy's Wedding",
+              "release_date": "1996-05-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avatar-legenda-ob-aange",
+      "title": "Аватар: Легенда об Аанге",
+      "original_title": "Avatar: The Last Airbender",
+      "type": "series",
+      "release_year": 2005,
+      "end_year": 2008,
+      "age_rating": 6,
+      "description": "Юный Аанг должен освоить управление четырьмя стихиями и восстановить равновесие мира. Вместе с друзьями он путешествует и учится ответственности за свой дар.",
+      "genres": [
+        "animaciya",
+        "boevik",
+        "priklyucheniya",
+        "fentezi"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [],
+      "actors": [
+        "Zach Tyler",
+        "Mae Whitman",
+        "Jack De Sena",
+        "Dante Basco",
+        "Dee Bradley Baker",
+        "Dee Bradley Baker"
+      ],
+      "poster_path": "posters/demo/avatar-legenda-ob-aange.jpg",
+      "sources": [
+        "https://www.tvmaze.com/shows/555/avatar-the-last-airbender",
+        "https://www.tvmaze.com/api#licensing",
+        "https://www.paramountplus.com/sneak-peak/avatar-the-last-airbender-character-guide-cast/"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Book One: Water - Chapter One: The Boy in the Iceberg",
+              "release_date": "2005-02-21"
+            },
+            {
+              "number": 2,
+              "name": "Book One: Water - Chapter Two: The Avatar Returns",
+              "release_date": "2005-02-21"
+            },
+            {
+              "number": 3,
+              "name": "Book One: Water - Chapter Three: The Southern Air Temple",
+              "release_date": "2005-02-25"
+            },
+            {
+              "number": 4,
+              "name": "Book One: Water - Chapter Four: The Warriors of Kyoshi",
+              "release_date": "2005-03-04"
+            },
+            {
+              "number": 5,
+              "name": "Book One: Water - Chapter Five: The King of Omashu",
+              "release_date": "2005-03-18"
+            },
+            {
+              "number": 6,
+              "name": "Book One: Water - Chapter Six: Imprisoned",
+              "release_date": "2005-03-25"
+            },
+            {
+              "number": 7,
+              "name": "Book One: Water - Chapter Seven: The Spirit World (Winter Solstice, Part 1)",
+              "release_date": "2005-04-08"
+            },
+            {
+              "number": 8,
+              "name": "Book One: Water - Chapter Eight: Avatar Roku (Winter Solstice, Part 2)",
+              "release_date": "2005-04-15"
+            },
+            {
+              "number": 9,
+              "name": "Book One: Water - Chapter Nine: The Waterbending Scroll",
+              "release_date": "2005-04-29"
+            },
+            {
+              "number": 10,
+              "name": "Book One: Water - Chapter Ten: Jet",
+              "release_date": "2005-05-06"
+            },
+            {
+              "number": 11,
+              "name": "Book One: Water - Chapter Eleven: The Great Divide",
+              "release_date": "2005-05-20"
+            },
+            {
+              "number": 12,
+              "name": "Book One: Water - Chapter Twelve: The Storm",
+              "release_date": "2005-06-03"
+            },
+            {
+              "number": 13,
+              "name": "Book One: Water - Chapter Thirteen: The Blue Spirit",
+              "release_date": "2005-06-17"
+            },
+            {
+              "number": 14,
+              "name": "Book One: Water - Chapter Fourteen: The Fortuneteller",
+              "release_date": "2005-09-23"
+            },
+            {
+              "number": 15,
+              "name": "Book One: Water - Chapter Fifteen: Bato of the Water Tribe",
+              "release_date": "2005-10-07"
+            },
+            {
+              "number": 16,
+              "name": "Book One: Water - Chapter Sixteen: The Deserter",
+              "release_date": "2005-10-21"
+            },
+            {
+              "number": 17,
+              "name": "Book One: Water - Chapter Seventeen: The Northern Air Temple",
+              "release_date": "2005-11-04"
+            },
+            {
+              "number": 18,
+              "name": "Book One: Water - Chapter Eighteen: The Waterbending Master",
+              "release_date": "2005-11-18"
+            },
+            {
+              "number": 19,
+              "name": "Book One: Water - Chapter Nineteen: The Siege of the North, Part 1",
+              "release_date": "2005-12-02"
+            },
+            {
+              "number": 20,
+              "name": "Book One: Water - Chapter Twenty: The Siege of the North, Part 2",
+              "release_date": "2005-12-02"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": null,
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Book Two: Earth - Chapter One: The Avatar State",
+              "release_date": "2006-03-17"
+            },
+            {
+              "number": 2,
+              "name": "Book Two: Earth - Chapter Two: The Cave of Two Lovers",
+              "release_date": "2006-03-24"
+            },
+            {
+              "number": 3,
+              "name": "Book Two: Earth - Chapter Three: Return to Omashu",
+              "release_date": "2006-04-07"
+            },
+            {
+              "number": 4,
+              "name": "Book Two: Earth - Chapter Four: The Swamp",
+              "release_date": "2006-04-14"
+            },
+            {
+              "number": 5,
+              "name": "Book Two: Earth - Chapter Five: Avatar Day",
+              "release_date": "2006-04-28"
+            },
+            {
+              "number": 6,
+              "name": "Book Two: Earth - Chapter Six: The Blind Bandit",
+              "release_date": "2006-05-05"
+            },
+            {
+              "number": 7,
+              "name": "Book Two: Earth - Chapter Seven: Zuko Alone",
+              "release_date": "2006-05-12"
+            },
+            {
+              "number": 8,
+              "name": "Book Two: Earth - Chapter Eight: The Chase",
+              "release_date": "2006-05-26"
+            },
+            {
+              "number": 9,
+              "name": "Book Two: Earth - Chapter Nine: Bitter Work",
+              "release_date": "2006-06-02"
+            },
+            {
+              "number": 10,
+              "name": "Book Two: Earth - Chapter Ten: The Library",
+              "release_date": "2006-07-14"
+            },
+            {
+              "number": 11,
+              "name": "Book Two: Earth - Chapter Eleven: The Desert",
+              "release_date": "2006-07-14"
+            },
+            {
+              "number": 12,
+              "name": "Book Two: Earth - Chapter Twelve: The Serpent's Pass",
+              "release_date": "2006-09-15"
+            },
+            {
+              "number": 13,
+              "name": "Book Two: Earth - Chapter Thirteen: The Drill",
+              "release_date": "2006-09-15"
+            },
+            {
+              "number": 14,
+              "name": "Book Two: Earth - Chapter Fourteen: City of Walls and Secrets",
+              "release_date": "2006-09-22"
+            },
+            {
+              "number": 15,
+              "name": "Book Two: Earth - Chapter Fifteen: The Tales of Ba Sing Se",
+              "release_date": "2006-09-29"
+            },
+            {
+              "number": 16,
+              "name": "Book Two: Earth - Chapter Sixteen: Appa's Lost Days",
+              "release_date": "2006-10-13"
+            },
+            {
+              "number": 17,
+              "name": "Book Two: Earth - Chapter Seventeen: Lake Laogai",
+              "release_date": "2006-11-03"
+            },
+            {
+              "number": 18,
+              "name": "Book Two: Earth - Chapter Eighteen: The Earth King",
+              "release_date": "2006-11-17"
+            },
+            {
+              "number": 19,
+              "name": "Book Two: Earth - Chapter Nineteen: The Guru",
+              "release_date": "2006-12-01"
+            },
+            {
+              "number": 20,
+              "name": "Book Two: Earth - Chapter Twenty: The Crossroads of Destiny",
+              "release_date": "2006-12-01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

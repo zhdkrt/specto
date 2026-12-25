@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="897.308" height="920.779" viewBox="0 0 897.308 920.779" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 122">
+<g id="Ellipse 28" filter="url(#filter0_f_0_433)">
+<ellipse cx="448.654" cy="460.389" rx="222.654" ry="234.389" fill="#5900FF"/>
+</g>
+<g id="Ellipse 29" filter="url(#filter1_f_0_433)">
+<ellipse cx="449.995" cy="595.405" rx="130.659" ry="99.3811" fill="#E5D9FF"/>
+</g>
+<g id="Ellipse 30" filter="url(#filter2_f_0_433)">
+<ellipse cx="449.996" cy="460.395" rx="95.9945" ry="65.6291" fill="#E5D9FF"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_433" x="-6.99095e-06" y="-3.5295e-06" width="897.308" height="920.779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="113" result="effect1_foregroundBlur_0_433"/>
+</filter>
+<filter id="filter1_f_0_433" x="219.336" y="396.024" width="461.319" height="398.762" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_0_433"/>
+</filter>
+<filter id="filter2_f_0_433" x="214.002" y="254.766" width="471.989" height="411.258" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60" result="effect1_foregroundBlur_0_433"/>
+</filter>
+</defs>
+</svg>

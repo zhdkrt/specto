@@ -1,0 +1,20 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="glass" x="-4" y="-4" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1 1" result="outside"/>
+<feOffset in="outside" dx="1.5" dy="1.5"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feComposite in2="SourceAlpha" operator="in"/>
+<feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0" result="light1"/>
+<feOffset in="outside" dx="-1.5" dy="-1.5"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feComposite in2="SourceAlpha" operator="in"/>
+<feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0" result="light2"/>
+<feMorphology in="SourceAlpha" operator="erode" radius="0.7" result="inner"/>
+<feComposite in="SourceAlpha" in2="inner" operator="out"/>
+<feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0" result="rim"/>
+<feColorMatrix in="SourceGraphic" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.21 0" result="base"/>
+<feMerge><feMergeNode in="base"/><feMergeNode in="light1"/><feMergeNode in="light2"/><feMergeNode in="rim"/></feMerge>
+</filter></defs>
+<g filter="url(#glass)"><path transform="translate(0.95 0.75) scale(0.876 0.86)" d="M20.9225 7.61799C20.8287 7.32974 20.6517 7.07568 20.4138 6.88783C20.1759 6.69997 19.8877 6.58673 19.5856 6.56237L14.0543 6.11612L11.9187 0.951432C11.8032 0.670011 11.6066 0.42929 11.354 0.259874C11.1013 0.0904583 10.804 0 10.4998 0C10.1956 0 9.89827 0.0904583 9.64562 0.259874C9.39296 0.42929 9.19639 0.670011 9.08089 0.951432L6.94714 6.11518L1.41308 6.56237C1.11043 6.58797 0.822071 6.7023 0.584119 6.89106C0.346168 7.07982 0.169211 7.3346 0.0754186 7.62348C-0.0183732 7.91237 -0.0248287 8.2225 0.056861 8.51504C0.138551 8.80757 0.304752 9.0695 0.534643 9.26799L4.75339 12.9083L3.46808 18.3514C3.3962 18.6471 3.4138 18.9575 3.51865 19.2432C3.6235 19.5289 3.81087 19.777 4.05698 19.956C4.30309 20.135 4.59684 20.2369 4.90093 20.2486C5.20503 20.2604 5.50576 20.1815 5.76496 20.0221L10.4993 17.1083L15.2365 20.0221C15.4958 20.1796 15.7959 20.257 16.0991 20.2443C16.4022 20.2317 16.6949 20.1297 16.9401 19.951C17.1854 19.7724 17.3724 19.5252 17.4774 19.2406C17.5825 18.9559 17.601 18.6466 17.5306 18.3514L16.2406 12.9074L20.4593 9.26706C20.6911 9.06889 20.8588 8.8064 20.9413 8.51284C21.0237 8.21927 21.0172 7.90784 20.9225 7.61799Z" fill="white"/></g>
+</svg>

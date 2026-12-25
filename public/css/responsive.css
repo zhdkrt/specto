@@ -1,0 +1,382 @@
+/* Shared responsive layouts, based on design/адаптив. */
+.header-toggle { display: none; }
+.not-found { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 80px 20px; text-align: center; }
+.not-found-code { font-size: clamp(130px, 16vw, 220px); line-height: 1; color: #b08cff; font-weight: 600; }
+.not-found h1 { font-size: 32px; line-height: 1.25; }
+.not-found p { max-width: 440px; font-size: 16px; line-height: 1.5; color: var(--text-muted); }
+.not-found .btn { margin-top: 8px; }
+
+@media (min-width: 901px) {
+  .hero-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; line-height: 20px; height: 40px; }
+}
+
+@media (min-width: 901px) and (max-width: 1268px) {
+  .header { height: auto; flex-wrap: wrap; row-gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+  .header .nav { display: flex; flex: 1 0 100%; order: 3; flex-wrap: wrap; gap: 12px 20px; }
+  .header-actions { margin-left: auto; }
+  .hero-title { font-size: clamp(40px, 5vw, 56px); line-height: 1.15; }
+  .promo-text, .promo-text p { width: auto; height: auto; }
+  .promo-text { gap: 16px; }
+  .promo-text h2 { font-size: 28px; line-height: 1.25; white-space: normal; }
+  .promo { gap: 24px; padding: 32px; }
+}
+
+@media (max-width: 1268px) {
+  .hero-content, .film-info, .collection-body, .review-list, .review-form { min-width: 0; }
+  .film-desc { line-height: 1.5; }
+  .rate { flex-wrap: wrap; height: auto; gap: 8px; }
+  .rate-label { width: auto; }
+  .review-form { width: 100%; min-width: 0; }
+  .settings-card { max-width: 708px; }
+  .account-settings .settings-card { max-width: none; }
+  .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); height: auto; }
+  .filter, .select { min-width: 0; }
+  .collection-body h3 { white-space: normal; line-height: 1.3; }
+  .sorts { margin: -36px 0 40px; }
+}
+
+@media (max-width: 900px) {
+  .header { position: relative; z-index: 20; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 16px; min-height: 60px; height: auto; padding: 10px 16px; margin-bottom: 24px; }
+  .header .logo { gap: 8px; min-width: 0; }
+  .header .logo-text { font-size: 24px; }
+  .header .logo-icon { width: 32px; height: 32px; }
+  .header .logo-icon img { width: 60px; height: 60px; left: -30px; top: -8px; }
+  .header-actions { display: flex; flex: none; min-width: 0; justify-content: flex-end; gap: 12px; }
+  .header-toggle { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; flex-shrink: 0; color: var(--text); cursor: pointer; border-radius: 8px; }
+  .header-toggle:hover, .header-toggle.is-open { background: rgba(206,209,255,.1); }
+  .header-toggle:focus-visible, .header .nav a:focus-visible { outline: 2px solid #b08cff; outline-offset: 3px; }
+  .header .nav { display: none; grid-column: 1 / -1; order: 3; width: 100%; padding-top: 16px; gap: 8px; font-size: 14px; }
+  .header--menu-open .nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .header .nav a { padding: 12px 8px; border-radius: 8px; white-space: normal; text-align: left; }
+  .header .nav a:hover { background: rgba(206,209,255,.08); }
+  .header .search { display: none; position: absolute; top: calc(100% + 8px); left: 0; width: 100%; max-width: none; height: 48px; padding: 0 16px; gap: 12px; z-index: 20; background: #1b1028; box-shadow: var(--rim-soft), var(--edge-soft); }
+  .header--search-open .search { display: flex; }
+  .header .search input { display: block; font-size: 16px; }
+  .hero { min-height: 460px; height: auto; }
+  .hero-content { padding: 100px 32px 32px; }
+  .hero-title { font-size: 40px; line-height: 1.15; }
+  .hero-desc { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; width: auto; height: auto; line-height: 1.5; overflow: hidden; }
+  .hero-meta { flex-wrap: wrap; }
+  .promo { padding: 28px; gap: 20px; }
+  .promo-text { width: 100%; height: auto; gap: 16px; }
+  .promo-text h2 { font-size: 26px; line-height: 1.25; }
+  .promo-text p { width: auto; height: auto; display: block; line-height: 1.5; }
+  .movie-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .catalog:not(.collections) .movie-row { display: flex; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; padding-bottom: 8px; margin-bottom: 0; scrollbar-width: thin; scrollbar-color: #74519f transparent; }
+  .catalog:not(.collections) .movie-row .poster { width: clamp(156px, 28vw, 220px); flex: 0 0 clamp(156px, 28vw, 220px); aspect-ratio: 156 / 232; scroll-snap-align: start; }
+  .collections-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .collection-card { width: auto; }
+  .collection-body { gap: 16px; }
+  .collection-body h3 { font-size: 18px; }
+  .collection-desc p { font-size: 14px; line-height: 1.4; }
+  .collection-link { font-size: 14px; }
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filter { gap: 12px; }
+  .filter-label { font-size: 14px; padding-left: 4px; }
+  .filters .select { width: 100%; }
+  .sorts { gap: 10px; }
+  .sort-btn { font-size: 13px; }
+  .film { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 0; }
+  .film-poster { width: 100%; max-width: 396px; justify-self: center; aspect-ratio: 2 / 3; }
+  .film-info { width: 100%; gap: 20px; }
+  .film-people { grid-template-columns: 1fr; gap: 16px; }
+  .film-desc { max-width: none; height: auto; }
+  .film-title { font-size: 30px; }
+  .reviews { grid-template-columns: minmax(0, 1fr); }
+  .review-list { min-width: 0; }
+  .review { min-width: 0; }
+  .review-head { gap: 12px; min-width: 0; height: auto; }
+  .review-name { overflow-wrap: anywhere; }
+  .review-score { flex-shrink: 0; }
+  .review-form { height: auto; }
+  .review-text { display: block; height: auto; -webkit-line-clamp: unset; line-height: 1.5; overflow-wrap: anywhere; }
+  .review-input { height: 110px; }
+  .cabinet { padding-top: 0; padding-bottom: 48px; }
+  .cab-top { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; height: auto; margin-bottom: 24px; }
+  .profile-card { grid-column: 1 / -1; height: auto; min-height: 160px; padding: 28px 72px 28px 132px; }
+  .profile-avatar { left: 24px; top: 32px; width: 80px; height: 80px; }
+  .profile-name { font-size: 26px; line-height: 1.3; overflow-wrap: anywhere; }
+  .profile-meta { font-size: 14px; line-height: 1.4; white-space: normal; }
+  .profile-meta + .profile-meta { margin-top: 8px; }
+  .profile-actions { gap: 12px; top: 16px; right: 16px; }
+  .stat { height: 96px; padding: 12px 8px; }
+  .stat-value { font-size: 26px; line-height: 1.2; }
+  .stat-label { font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+  .cab-tabs { display: flex; gap: 0; width: 100%; min-width: 0; height: auto; border-radius: 20px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #74519f transparent; margin-bottom: 24px; background: rgba(206,209,255,.1); box-shadow: var(--rim-card), var(--edge-card), var(--light-soft); }
+  .cab-tabs.glass--card::after { content: none; }
+  .cab-tab, .cab-tab.btn { flex: 1 0 118px; width: auto; padding: 0 8px; min-height: 40px; font-size: 13px; white-space: nowrap; }
+  .cab-filter { width: min(282px, 100%); margin-bottom: 24px; }
+  .cab-filter-label { font-size: 18px; margin-bottom: 12px; }
+  .cab-filter .select { width: 100%; }
+  .watch-list { width: 100%; }
+  .watch { gap: 20px; }
+  .watch-title { padding-right: 100px; }
+  .watch-tags { gap: 8px; }
+  .tag { min-width: 0; font-size: 12px; padding: 0 10px; }
+  .watch-desc { font-size: 14px; line-height: 1.4; }
+  .watch-actions { gap: 12px; }
+  .account-settings { grid-template-columns: minmax(0, 1fr); }
+  .account-settings .settings-card { max-width: none; }
+  .inline-form { flex-wrap: wrap; }
+  .settings-card h3 { overflow-wrap: anywhere; line-height: 1.4; }
+  .cab-reviews > .settings-card { margin-bottom: 0; }
+  .cab-review .review-head { min-height: 40px; gap: 8px; }
+  .cab-review .review-rate { flex-wrap: wrap; gap: 4px; }
+  .cab-review .review-rate-film { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .footer { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 32px 28px 24px; gap: 28px 24px; height: auto; }
+  .footer-brand { margin-top: 0; grid-column: 1 / -1; }
+  .footer-brand p { width: auto; max-width: 440px; height: auto; display: block; line-height: 1.5; }
+  .footer-col { min-width: 0; gap: 14px; }
+  .footer-col a { white-space: normal; }
+  .copyright { position: static; grid-column: 1 / -1; margin-top: 8px; }
+  .access-error { padding: 64px 0; gap: 24px; }
+}
+
+@media (max-width: 600px) {
+  .page { width: calc(100% - 32px); }
+  .header { margin-top: 8px; margin-bottom: 16px; min-height: 52px; padding: 8px 12px; border-radius: 14px; gap: 0 8px; }
+  .header .logo-text { font-size: 20px; font-weight: 500; }
+  .header .logo-icon { width: 24px; height: 24px; }
+  .header .logo-icon img { width: 48px; height: 48px; left: -25px; top: -8px; }
+  .header-actions { gap: 10px; }
+  .header-toggle, .header .avatar, .header .avatar img { width: 32px; height: 32px; }
+  .hero { display: flex; align-items: flex-end; min-height: 460px; margin-bottom: 24px; padding: 12px; }
+  .hero-img { object-position: center; }
+  .hero-content { width: 100%; padding: 20px 16px; gap: 16px; border-radius: 12px; background: rgba(7,1,14,.78); backdrop-filter: blur(8px); }
+  .hero-title { font-size: 26px; line-height: 1.2; }
+  .hero-meta { flex-direction: row; gap: 8px 12px; font-size: 12px; line-height: 1.5; }
+  .hero-year { width: auto; }
+  .hero-desc { font-size: 13px; line-height: 1.4; -webkit-line-clamp: 3; }
+  .hero-actions { flex-direction: row; gap: 10px; width: 100%; }
+  .hero-actions .btn { width: auto; flex: 1; min-width: 0; font-size: 13px; }
+  .hero-actions .btn:first-child { flex: 1.15; }
+  .promo { min-height: 200px; height: auto; padding: 20px; gap: 16px; margin-bottom: 40px; }
+  .promo-text { gap: 16px; }
+  .promo-text h2 { font-size: 20px; line-height: 1.3; }
+  .promo-text p { font-size: 13px; line-height: 1.4; }
+  .promo .btn { width: 200px; max-width: 100%; font-size: 13px; }
+  .catalog { margin-bottom: 40px; }
+  .section-head { margin-bottom: 16px; }
+  .section-head h2 { font-size: 22px; line-height: 1.25; margin-bottom: 10px; }
+  .section-head p { font-size: 12px; line-height: 1.5; font-weight: 400; }
+  .movie-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 32px; }
+  .poster { width: 100%; min-width: 0; height: auto; aspect-ratio: 173 / 232; border-radius: 12px; }
+  .poster-fallback { font-size: 40px; }
+  .catalog:not(.collections) .movie-row { display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; padding: 0 0 8px; margin-bottom: 0; scrollbar-width: thin; scrollbar-color: #74519f transparent; }
+  .catalog:not(.collections) .movie-row .poster { width: 156px; flex: 0 0 156px; aspect-ratio: 156 / 232; scroll-snap-align: start; }
+  .badge { top: 8px; height: 24px; font-size: 12px; }
+  .badge-new { left: 8px; width: auto; padding: 0 8px; }
+  .badge-rating { right: 8px; width: 40px; }
+  .poster-hover { padding: 0 12px 12px; }
+  .poster-year { font-size: 12px; }
+  .poster-name { font-size: 16px; line-height: 1.3; }
+  .poster-desc { display: none; }
+  .poster-play { display: none; }
+  .collections-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .collection-card { width: 100%; height: auto; min-height: 350px; }
+  .collection-media { position: relative; top: auto; left: auto; right: auto; height: 160px; }
+  .collection-body { position: relative; top: auto; padding: 20px 16px 24px; gap: 16px; }
+  .collection-body h3 { font-size: 18px; line-height: 1.3; }
+  .collection-desc { display: block; height: auto; }
+  .collection-desc p { font-size: 13px; line-height: 1.4; -webkit-line-clamp: 4; }
+  .collection-link { font-size: 13px; }
+  .badge-count { left: 12px; width: auto; padding: 0 12px; }
+  .page-head { padding-top: 16px; margin-bottom: 24px; }
+  .page-head h1 { font-size: 28px; line-height: 1.25; margin-bottom: 12px; }
+  .page-head p { height: auto; font-size: 13px; line-height: 1.5; }
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 16px; gap: 20px 12px; margin-bottom: 24px; }
+  .filter { gap: 12px; }
+  .filter-label { font-size: 13px; line-height: 18px; padding-left: 0; }
+  .select select { font-size: 14px; padding-left: 12px; padding-right: 32px; }
+  .select-icon { right: 10px; }
+  .sorts { gap: 8px; margin: 0 0 24px; }
+  .sort-btn { min-height: 36px; padding: 8px 12px; font-size: 12px; line-height: 1.3; }
+  .pagination { flex-wrap: wrap; gap: 18px; margin: 40px 0; font-size: 13px; }
+  .film { gap: 24px; }
+  .film-poster { max-width: 100%; aspect-ratio: 358 / 480; }
+  .film-poster img { object-fit: cover; }
+  .film-title { font-size: 24px; line-height: 1.25; }
+  .film-chips { gap: 8px; }
+  .chip { min-width: 54px; height: 28px; padding: 0 10px; font-size: 12px; }
+  .film-genres { gap: 8px; }
+  .genre, .genre--wide { width: auto; min-width: 0; max-width: 100%; padding: 8px 12px; font-size: 12px; height: auto; min-height: 36px; line-height: 1.4; text-align: center; }
+  .film-desc { font-size: 13px; line-height: 1.4; overflow: visible; }
+  .person-role { font-size: 12px; }
+  .person-name { font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+  .film-actions { gap: 10px; margin-top: 8px; }
+  .film-actions .btn { width: auto; flex: 1 1 130px; min-width: 0; font-size: 13px; }
+  .film-block-title { font-size: 22px; line-height: 1.3; }
+  .trailers-title { margin: 40px 0 16px; }
+  .trailers { gap: 16px; }
+  .trailer { flex: none; width: 100%; aspect-ratio: 358 / 200; }
+  .trailer-label { left: 16px; bottom: 16px; font-size: 13px; }
+  .reviews-title { margin: 40px 0 16px; }
+  .review-list { gap: 16px; }
+  .review { display: grid; gap: 16px; padding: 16px; height: auto; min-height: 160px; }
+  .review:has(.account-review-text) { padding-bottom: 16px; }
+  .review-avatar { left: 16px; top: 16px; width: 36px; height: 36px; }
+  .review-head { padding-left: 46px; min-height: 36px; align-items: center; }
+  .review-name { font-size: 13px; line-height: 1.4; }
+  .review-score { font-size: 12px; }
+  .review-score img { width: 18px; height: 18px; }
+  .review-text { top: auto; min-height: 0; margin: 0; font-size: 13px; line-height: 1.4; }
+  .review-foot { position: static; flex-wrap: wrap; gap: 8px; height: auto; font-size: 12px; }
+  .review-action { gap: 6px; }
+  .review-action--up { margin-right: 4px; }
+  .review-date { margin-left: auto; }
+  .review-form { padding: 20px 16px; }
+  .review-form h3 { font-size: 17px; line-height: 1.4; }
+  .rate { width: 100%; min-width: 0; align-items: stretch; margin-top: 16px; gap: 12px; }
+  .rate-label { font-size: 12px; line-height: 1.5; }
+  .rate-stars { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); direction: rtl; gap: 4px; width: 100%; min-width: 0; }
+  .rate-star { display: grid; place-items: center; width: 100%; height: 28px; }
+  .rate-star img { width: min(100%, 20px); height: 20px; object-fit: contain; }
+  .review-input { margin-top: 16px; height: 110px; font-size: 14px; line-height: 1.4; }
+  .review-form > .btn { max-width: 100%; font-size: 13px; }
+  .similar-title { margin: 40px 0 16px; }
+  .season-list { margin-top: 32px; }
+  .season-summary { padding: 16px; gap: 12px; }
+  .season-block h3 { font-size: 17px; line-height: 1.4; }
+  .season-count { padding: 6px 8px; font-size: 11px; }
+  .season-description { padding: 16px 16px 0; font-size: 13px; }
+  .season-block .season-episodes { padding: 12px; gap: 8px; }
+  .episode-row { grid-template-columns: 28px minmax(0,1fr) 36px; gap: 10px; padding: 12px 10px; }
+  .episode-number { width: 28px; height: 32px; font-size: 12px; }
+  .episode-name { font-size: 13px; }
+  .episode-meta { font-size: 11px; gap: 2px 8px; }
+  .episode-play.icon-btn { width: 36px; height: 36px; }
+  .episode-play.icon-btn img { width: 18px; height: 18px; }
+
+  .auth { padding-top: 24px; }
+  .auth-card, .auth-card--register { width: 100%; height: auto; margin: 0 auto 60px; padding: 32px 24px; }
+  .auth-logo { justify-content: center; gap: 12px; width: auto; }
+  .auth-logo .logo-icon { width: 36px; height: 36px; }
+  .auth-logo .logo-icon img { left: -40px; top: -12px; }
+  .auth-logo .logo-text { font-size: 30px; }
+  .auth-title, .auth-card--register .auth-title { margin-top: 24px; }
+  .auth-form { width: 100%; }
+  .auth-form .field, .auth-card--register .field { gap: 8px; margin-top: 20px; }
+  .auth-card--register .field:first-child { gap: 8px; }
+  .auth-form .field-label { font-size: 14px; padding-left: 0; }
+  .auth-form .field-input, .auth-card--register .field:first-child .field-input { height: 44px; font-size: 16px; padding: 0 16px; }
+  .auth-forgot { align-self: flex-end; margin: 8px 0 0; font-size: 12px; line-height: 1.5; }
+  .auth-submit, .auth-card--register .auth-submit { width: 100%; margin-top: 24px; font-size: 14px; }
+  .auth-switch, .auth-card--register .auth-switch { margin-top: 24px; left: 0; font-size: 14px; line-height: 1.5; text-align: center; }
+  .cab-top { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .profile-card { min-height: 150px; padding: 36px 56px 24px 114px; margin-bottom: 8px; }
+  .profile-avatar { width: 72px; height: 72px; left: 24px; top: 40px; }
+  .profile-name { font-size: 22px; }
+  .profile-meta { margin-top: 10px; font-size: 12px; }
+  .profile-actions { right: 16px; top: 14px; gap: 8px; }
+  .profile-actions .icon-btn { width: 36px; height: 36px; }
+  .stat { height: 96px; }
+  .stat-value { font-size: 22px; }
+  .stat-label { font-size: 11px; }
+  .watch { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; padding: 16px; }
+  .watch-poster { grid-column: 1; grid-row: 1 / 3; width: 90px; height: 130px; }
+  .watch-body { display: contents; }
+  .watch-title { grid-column: 2; padding-right: 0; font-size: 17px; line-height: 1.3; align-self: end; }
+  .watch-tags { grid-column: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-self: start; gap: 8px; margin: 0; }
+  .tag { width: auto; height: auto; min-height: 20px; padding: 3px 6px; font-size: 11px; white-space: normal; text-align: center; line-height: 1.3; }
+  .watch-desc { grid-column: 1 / -1; margin: 0; font-size: 13px; line-height: 1.4; -webkit-line-clamp: 3; }
+  .progress { grid-column: 1 / -1; margin-top: 0; }
+  .progress-label { font-size: 11px; }
+  .watch-actions { position: static; grid-column: 1 / -1; justify-content: flex-end; gap: 12px; }
+  .cab-filter { width: 100%; }
+  .cab-review .review { flex: none; padding: 16px; }
+  .cab-review .review-head { align-items: flex-start; }
+  .cab-review .review-rate { font-size: 12px; }
+  .cab-review .review-rate-film { font-size: 13px; }
+  .cab-review-actions { gap: 12px; }
+  .account-settings .settings-card { padding: 20px 16px; }
+  .account-settings .btn { width: 100%; }
+  .settings-card .watch-desc { margin-top: 0; }
+  .settings-card .field { min-width: 0; }
+  .settings-card .field-input { min-width: 0; }
+  .inline-form { gap: 12px; flex-wrap: wrap; }
+  .footer { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; padding: 24px 20px; border-radius: 14px 14px 0 0; }
+  .footer-logo { height: 40px; gap: 12px; }
+  .footer-logo-icon { width: 32px; height: 32px; }
+  .footer-logo-icon img { width: 54px; height: 54px; left: -22px; top: -9px; }
+  .footer-logo .logo-text { font-size: 24px; }
+  .footer-brand p { top: auto; max-width: none; margin-top: 16px; font-size: 13px; line-height: 1.4; }
+  .footer-col { gap: 12px; }
+  .footer-col h4 { font-size: 16px; line-height: 1.4; margin-bottom: 4px; }
+  .footer-col a { font-size: 13px; line-height: 1.4; }
+  .footer-col:last-of-type { grid-column: 1 / -1; }
+  .copyright { font-size: 13px; line-height: 1.5; margin-top: 8px; }
+  .not-found { gap: 24px; padding: 100px 0 64px; }
+  .not-found h1 { font-size: 24px; }
+  .not-found p { max-width: 330px; font-size: 15px; line-height: 1.4; }
+  .not-found .btn { width: 230px; font-size: 14px; }
+  .access-error { grid-template-columns: minmax(0, 1fr); padding: 48px 0; }
+  .access-error-code { grid-row: 1; }
+}
+
+@media (max-width: 359px) {
+  .header { padding-right: 8px; padding-left: 8px; }
+  .header-actions { gap: 4px; }
+  .hero-content { padding: 16px 12px; }
+  .hero-title { font-size: 24px; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; flex: none; }
+  .hero-actions .btn:first-child { flex: none; }
+  .filters { grid-template-columns: minmax(0, 1fr); }
+  .profile-card { padding-left: 88px; padding-right: 52px; }
+  .profile-avatar { left: 16px; width: 56px; height: 56px; }
+  .profile-name { font-size: 20px; }
+  .stat-label { font-size: 10px; }
+}
+
+/* Touch devices have no hover: expose the card details and actions immediately. */
+@media (max-width: 600px), (hover: none), (pointer: coarse) {
+  .poster .poster-fav,
+  .poster .poster-shade,
+  .poster .poster-copy,
+  .poster .poster-play { opacity: 1; }
+  .poster .poster-play { display: flex; }
+  .poster .poster-desc { display: -webkit-box; min-height: 2lh; }
+  .poster .badge-new { opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .poster-copy { display: block; }
+  .poster-year { display: flex; align-items: center; min-height: 32px; padding-right: 44px; }
+  .poster-name { display: block; white-space: nowrap; text-overflow: ellipsis; padding-right: 0; margin-top: 6px; font-size: 14px; line-height: 18px; }
+  .poster-desc { margin-top: 6px; min-height: 32px; font-size: 12px; line-height: 16px; }
+  .poster .poster-play { top: 0; right: 12px; width: 32px; height: 32px; }
+  .poster-shade { height: calc(100% + 16px); }
+}
+
+@media (max-width: 600px) {
+  .rating-score-field { flex-basis: 100%; }
+  .rating-score-field .select { width: 100%; }
+  .rating-actions .btn { width: 100%; }
+}
+
+@media (max-width: 600px) {
+  .account-media-card .watch-body { display: contents; }
+  .account-media-card .watch-poster { height: 130px; min-height: 0; align-self: start; }
+  .account-media-card .watch-tags { display: flex; }
+  .account-media-card .tag { padding: 4px 6px; font-size: 11px; }
+  .account-media-card .watch-desc { font-size: 13px; }
+  .rating-card .rating-actions, .rating-card .field-error { grid-column: 1 / -1; }
+}
+
+@media (max-width: 600px) {
+  .account-review-card .account-review-text,
+  .account-review-card .account-review-meta,
+  .account-review-card .account-review-edit,
+  .account-review-card .account-form-actions { grid-column: 1 / -1; }
+  .account-review-card .account-form-actions { gap: 12px; }
+  .account-review-card .account-form-actions .btn { width: 100%; }
+}
+
+@media (max-width: 900px) {
+  .account-review-card { column-gap: 20px; }
+}
+@media (max-width: 600px) {
+  .account-review-card { grid-template-columns: 90px minmax(0, 1fr); gap: 16px; }
+  .account-review-card .watch-poster { min-height: 0; }
+  .account-review-card > .account-review-edit { padding-top: 16px; }
+}

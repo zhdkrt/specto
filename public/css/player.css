@@ -1,0 +1,112 @@
+.watch-heading { display: grid; gap: 8px; }
+.specto-player { position: relative; width: 100%; min-width: 0; aspect-ratio: 16 / 9; max-height: 78vh; overflow: hidden; border-radius: var(--radius); background: var(--bg); border: 1px solid rgba(206,209,255,.2); box-shadow: var(--rim-card), var(--edge-card), 0 20px 70px #0005; isolation: isolate; color: #fff; }
+.specto-player .watch-player { display: block; width: 100%; height: 100%; max-height: none; border-radius: 0; object-fit: contain; }
+.player-ui { position: absolute; inset: 0; pointer-events: none; }
+.player-ui[hidden], .specto-player [hidden] { display: none !important; }
+.player-topbar { position: absolute; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 24px 40px; background: linear-gradient(rgba(7,1,14,.85), transparent); transition: opacity .2s; }
+.player-brand { display: flex; align-items: center; gap: 8px; margin-left: auto; flex-shrink: 0; font-size: 20px; font-weight: 600; letter-spacing: -.5px; text-shadow: 0 2px 8px #000; opacity: .85; }
+.player-brand img { width: 24px; height: 24px; }
+.player-episode-slot { flex: 1 1 auto; min-width: 0; max-width: 480px; pointer-events: auto; }
+.player-episode-slot:empty { display: none; }
+.player-episode-slot .watch-episode-form { display: grid; grid-template-columns: minmax(100px, .85fr) minmax(140px, 1.3fr) auto; gap: 12px; align-items: center; }
+.player-episode-slot .field { display: block; min-width: 0; margin: 0; }
+.player-episode-slot .field-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.player-episode-slot .field-input { height: 40px; padding: 0 10px; background: rgba(20,11,32,.78); font-size: 13px; font-family: var(--font); box-shadow: var(--rim-soft), var(--edge-soft), var(--light-soft); }
+.player-episode-slot .player-episode-submit { display: inline-flex; min-width: 40px; width: 40px; height: 40px; padding: 0; }
+.player-episode-slot .player-episode-submit-text { display: none; }
+.player-episode-submit .btn-label { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.player-episode-submit svg { width: 20px; height: 20px; }
+.player-center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; backdrop-filter: blur(12px); cursor: pointer; pointer-events: auto; transition: transform .2s, opacity .2s; }
+.player-center .btn-disc, .player-center .btn-fill, .player-center .btn-glow { border-radius: inherit; }
+.player-center .btn-label { display: grid; place-items: center; }
+.player-center svg { width: 34px; height: 34px; }
+.player-center.btn:hover { transform: translate(-50%, calc(-50% - 1px)); }
+.specto-player:not(.is-paused) .player-center { opacity: 0; visibility: hidden; pointer-events: none; }
+.player-controls { position: absolute; inset: auto 0 0; padding: 50px 24px 16px; background: linear-gradient(transparent,rgba(7,7,16,.85) 45%,rgba(7,7,16,.97)); pointer-events: auto; transition: opacity .2s; }
+.player-timeline { position: relative; display: flex; align-items: center; height: 24px; --buffer: 0%; }
+.player-timeline::before, .player-buffer { content: ''; position: absolute; left: 0; right: 0; height: 4px; border-radius: 10px; background: #fff3; pointer-events: none; }
+.player-buffer { width: var(--buffer); background: #ffffff52; }
+.player-range { --fill: 100%; appearance: none; -webkit-appearance: none; display: block; min-width: 0; width: 100%; height: 4px; padding: 0; margin: 0; border: 0; border-radius: 10px; background: linear-gradient(to right,#b08cff var(--fill),transparent var(--fill)); cursor: pointer; accent-color: #b08cff; }
+.player-seek { position: relative; --fill: 0%; }
+.player-range::-webkit-slider-thumb { appearance: none; width: 12px; height: 12px; border-radius: 50%; background: #e4d6ff; box-shadow: 0 0 12px #ad80ff88; }
+.player-range::-moz-range-thumb { width: 12px; height: 12px; border: 0; border-radius: 50%; background: #e4d6ff; }
+.player-range:disabled { opacity: .4; cursor: default; }
+.player-toolbar { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+.player-button { display: grid; place-items: center; flex: 0 0 auto; width: 40px; height: 40px; padding: 8px; border: 0; border-radius: 10px; background: rgba(206,209,255,.06); box-shadow: var(--rim-soft); color: #fff; cursor: pointer; transition: background .2s; }
+.player-button:hover { background: #b08cff30; }
+.player-button svg { width: 24px; height: 24px; }
+.specto-player :focus-visible { outline: 2px solid #cab0ff; outline-offset: 5px; }
+.specto-player:focus-visible { outline: 2px solid #cab0ff; outline-offset: 4px; }
+.player-volume { display: flex; align-items: center; gap: 6px; }
+.player-volume .player-range { width: 72px; background-color: #fff3; }
+.player-time { flex-shrink: 0; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.player-time-divider { color: #ffffff80; }
+.player-toolbar-end { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.player-speed { --select-arrow-inset: 10px; --select-arrow-width: 10px; --select-arrow-gap: 8px; }
+.player-speed select { width: 84px; min-height: 36px; border: 0; border-radius: 10px; box-shadow: var(--rim-soft), var(--edge-soft), var(--light-soft); padding: 4px 6px; font: inherit; font-size: 13px; color: #fff; background: rgba(20,11,32,.85); color-scheme: dark; cursor: pointer; }
+.player-message { position: absolute; left: 16px; right: 16px; top: 72px; padding: 12px 16px; border-radius: 12px; background: #171326e8; font-size: 14px; line-height: 1.5; text-align: center; }
+.player-loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); }
+.player-loading > span:first-child { display: block; width: 40px; height: 40px; border: 3px solid #ffffff33; border-top-color: #c5a5ff; border-radius: 50%; animation: player-spin 1s linear infinite; }
+.specto-player.is-buffering .player-center { visibility: hidden; }
+@keyframes player-spin { to { transform: rotate(360deg); } }
+.specto-player.is-idle:not(.is-paused) .player-controls:not(:focus-within), .specto-player.is-idle:not(.is-paused) .player-topbar:not(:focus-within) { opacity: 0; pointer-events: none; }
+.specto-player.is-idle:not(.is-paused) { cursor: none; }
+.specto-player.is-idle:not(.is-paused) .player-topbar:not(:focus-within) .player-episode-slot { pointer-events: none; }
+.specto-player:fullscreen { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
+.specto-player:fullscreen .player-controls { padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+.player-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.watch-player-foot { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+.watch-player-foot .field-hint { margin: 0; }
+.player-shortcuts { color: rgba(206,209,255,.5); font-size: 11px; line-height: 1.6; }
+.watch-episodes { display: grid; gap: 24px; padding: 28px; border-radius: 20px; min-width: 0; }
+.watch-episodes-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.watch-episodes-heading h2 { font-size: 20px; font-weight: 600; }
+.watch-episodes-heading .field-hint { margin: 0; }
+.watch-episode-form { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+.watch-episode-form .field { flex: 1 1 200px; min-width: 0; }
+.watch-episode-form select { width: 100%; text-overflow: ellipsis; color: #fff; color-scheme: dark; }
+.watch-episode-form option, .watch-episode-form optgroup { color: #fff; background: #1b162a; }
+.watch-episode-form > .btn { flex: 0 0 auto; }
+.watch-episode-navigation { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.watch-episode-navigation svg { width: 20px; height: 20px; flex-shrink: 0; }
+.watch-episode-navigation .btn-label { display: flex; align-items: center; gap: 10px; }
+@media (max-width: 700px) {
+  .specto-player { border-radius: 14px; }
+  .player-controls { padding: 24px 12px 8px; }
+  .player-toolbar { gap: 3px; }
+  .player-button { width: 34px; height: 36px; padding: 6px; }
+  .player-button svg { width: 22px; height: 22px; }
+  .player-volume .player-range { display: none; }
+  .player-toolbar-end { gap: 4px; }
+  .player-speed select { width: 72px; min-height: 32px; font-size: 12px; }
+  .player-time { font-size: 11px; }
+  .player-topbar { padding: 12px 12px 24px; gap: 12px; }
+  .player-brand { font-size: 16px; gap: 6px; }
+  .player-brand img { width: 20px; height: 20px; }
+  .has-episodes .player-brand { display: none; }
+  .player-episode-slot { max-width: none; }
+  .player-episode-slot .watch-episode-form { grid-template-columns: minmax(72px,.8fr) minmax(90px,1.2fr) 40px; gap: 8px; }
+  .player-episode-slot .field-input { height: 34px; padding: 0 6px; font-size: 11px; }
+  .player-center { width: 56px; height: 56px; }
+  .player-center svg { width: 26px; height: 26px; }
+  .player-shortcuts { display: none; }
+  .watch-episodes { padding: 20px 16px; gap: 20px; border-radius: 14px; }
+  .watch-episodes-heading h2 { font-size: 18px; }
+  .watch-episode-form { gap: 16px; }
+  .watch-episode-form .field { flex-basis: 100%; }
+  .watch-episode-form > .btn { width: 100%; }
+  .watch-episode-navigation .btn { flex: 1 1 200px; }
+  .player-message { top: 54px; font-size: 12px; padding: 8px; }
+}
+@media (max-width: 420px) {
+  .player-skip { display: none; }
+  .player-toolbar { gap: 4px; }
+  .player-center { top: 42%; width: 48px; height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .player-controls, .player-topbar, .player-center, .player-button { transition: none; }
+}
+
+.watch-episodes[hidden], .watch-episodes [hidden] { display: none !important; }
+
+@media (max-width: 360px) { .has-episodes .player-center { top: 48%; width: 40px; height: 40px; } }

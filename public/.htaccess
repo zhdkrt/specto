@@ -1,0 +1,38 @@
+# PHP limits for this project (OSPanel Apache + mod_php).
+# Keep room in the POST body for posters and multipart form fields.
+<IfModule php_module>
+    php_value upload_max_filesize 4096M
+    php_value post_max_size 4160M
+    php_value max_input_time 3600
+    php_value max_execution_time 600
+</IfModule>
+
+# Older Apache versions cannot express a body limit above 2 GB here.
+# PHP and Laravel enforce the upload limit instead.
+LimitRequestBody 0
+
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Handle X-XSRF-Token Header
+    RewriteCond %{HTTP:x-xsrf-token} .
+    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Send Requests To Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>

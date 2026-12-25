@@ -1,0 +1,521 @@
+{
+  "checked_at": "2026-12-06",
+  "video_files_included": false,
+  "notes": "Curated factual metadata checked against public Kinopoisk pages. Original short Russian summaries; no reviews, external ratings or videos imported. Cast lists are intentionally abbreviated. Episode dates follow Kinopoisk.",
+  "genres": {
+    "drama": "Драма",
+    "komediya": "Комедия",
+    "kriminal": "Криминал",
+    "triller": "Триллер",
+    "fantastika": "Фантастика",
+    "priklyucheniya": "Приключения",
+    "fentezi": "Фэнтези",
+    "uzhasy": "Ужасы",
+    "melodrama": "Мелодрама",
+    "boevik": "Боевик",
+    "semejnyj": "Семейный",
+    "animaciya": "Анимация",
+    "detektiv": "Детектив",
+    "istoriya": "История",
+    "voennyj": "Военный",
+    "anime": "Аниме",
+    "sport": "Спорт"
+  },
+  "titles": [
+    {
+      "kinopoisk_id": 435,
+      "slug": "zelenaya-milya",
+      "title": "Зеленая миля",
+      "original_title": "The Green Mile",
+      "type": "movie",
+      "release_year": 1999,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "drama",
+        "fentezi",
+        "kriminal"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Фрэнк Дарабонт"
+      ],
+      "actors": [
+        "Том Хэнкс",
+        "Дэвид Морс",
+        "Бонни Хант",
+        "Майкл Кларк Дункан"
+      ],
+      "description": "Начальник тюремного блока знакомится с необычным заключённым. События заставляют его пересмотреть представления о справедливости, сострадании и человеческих возможностях.",
+      "poster_path": "posters/kinopoisk-demo/zelenaya-milya.jpg",
+      "poster_source": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/4057c4b8-8208-4a04-b169-26b0661453e3/600x900",
+      "sources": [
+        "https://www.kinopoisk.ru/film/435/"
+      ],
+      "seasons": []
+    },
+    {
+      "kinopoisk_id": 447301,
+      "slug": "nachalo",
+      "title": "Начало",
+      "original_title": "Inception",
+      "type": "movie",
+      "release_year": 2010,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "fantastika",
+        "boevik",
+        "triller",
+        "drama",
+        "detektiv"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ],
+        [
+          "GB",
+          "Великобритания"
+        ]
+      ],
+      "directors": [
+        "Кристофер Нолан"
+      ],
+      "actors": [
+        "Леонардо ДиКаприо",
+        "Джозеф Гордон-Левитт",
+        "Эллиот Пейдж",
+        "Том Харди"
+      ],
+      "description": "Команда специалистов проникает в чужие сновидения ради сложного задания. Для её руководителя операция становится шансом вернуться домой, но воспоминания вмешиваются в тщательно продуманный план.",
+      "poster_path": "posters/kinopoisk-demo/nachalo.jpg",
+      "poster_source": "https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/cef993d4-f2b8-4422-af85-59fea53c99e8/1920x",
+      "sources": [
+        "https://www.kinopoisk.ru/film/447301/"
+      ],
+      "seasons": [],
+      "poster_download_source": "https://st.kp.yandex.net/images/film_big/447301.jpg"
+    },
+    {
+      "kinopoisk_id": 258687,
+      "slug": "interstellar",
+      "title": "Интерстеллар",
+      "original_title": "Interstellar",
+      "type": "movie",
+      "release_year": 2014,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "fantastika",
+        "drama",
+        "priklyucheniya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ],
+        [
+          "GB",
+          "Великобритания"
+        ],
+        [
+          "CA",
+          "Канада"
+        ]
+      ],
+      "directors": [
+        "Кристофер Нолан"
+      ],
+      "actors": [
+        "Мэттью Макконахи",
+        "Энн Хэтэуэй",
+        "Джессика Честейн",
+        "Маккензи Фой"
+      ],
+      "description": "Земля становится всё менее пригодной для жизни. Бывший пилот присоединяется к космической экспедиции, чтобы найти новый дом для людей, оставив собственных детей ждать его возвращения.",
+      "poster_path": "posters/kinopoisk-demo/interstellar.jpg",
+      "poster_source": "https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/565faf0d-40a6-435f-b5fa-4fa6aea055fd/576x",
+      "sources": [
+        "https://www.kinopoisk.ru/film/258687/"
+      ],
+      "seasons": [],
+      "poster_download_source": "https://st.kp.yandex.net/images/film_big/258687.jpg"
+    },
+    {
+      "kinopoisk_id": 301,
+      "slug": "matrica",
+      "title": "Матрица",
+      "original_title": "The Matrix",
+      "type": "movie",
+      "release_year": 1999,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "fantastika",
+        "boevik"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ],
+        [
+          "AU",
+          "Австралия"
+        ]
+      ],
+      "directors": [
+        "Лана Вачовски",
+        "Лилли Вачовски"
+      ],
+      "actors": [
+        "Киану Ривз",
+        "Лоренс Фишбёрн",
+        "Кэрри-Энн Мосс",
+        "Хьюго Уивинг"
+      ],
+      "description": "Программист замечает странности в привычном мире. Знакомство с группой повстанцев открывает ему скрытую реальность и ставит перед выбором, от которого зависит судьба многих людей.",
+      "poster_path": "posters/kinopoisk-demo/matrica.jpg",
+      "poster_source": "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/8a4e9e8e-1ff3-4196-83d5-553e06f9f838/576x",
+      "sources": [
+        "https://www.kinopoisk.ru/film/301/"
+      ],
+      "seasons": [],
+      "poster_download_source": "https://st.kp.yandex.net/images/film_big/301.jpg"
+    },
+    {
+      "kinopoisk_id": 448,
+      "slug": "forrest-gamp",
+      "title": "Форрест Гамп",
+      "original_title": "Forrest Gump",
+      "type": "movie",
+      "release_year": 1994,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "drama",
+        "komediya",
+        "melodrama",
+        "istoriya",
+        "voennyj"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Роберт Земекис"
+      ],
+      "actors": [
+        "Том Хэнкс",
+        "Робин Райт",
+        "Салли Филд",
+        "Гэри Синиз"
+      ],
+      "description": "Добродушный Форрест рассказывает о своей жизни и людях, которых встретил. Его личная история переплетается с важными событиями американского общества второй половины двадцатого века.",
+      "poster_path": "posters/kinopoisk-demo/forrest-gamp.jpg",
+      "poster_source": "https://s3.afisha.ru/mediastorage/c7/68/b112cd9e835349899567623f68c7.jpg",
+      "sources": [
+        "https://www.kinopoisk.ru/film/448/"
+      ],
+      "seasons": [],
+      "poster_page": "https://www.afisha.ru/movie/forrest-gamp-175849/"
+    },
+    {
+      "kinopoisk_id": 535341,
+      "slug": "odin-plyus-odin",
+      "title": "1+1",
+      "original_title": "Intouchables",
+      "type": "movie",
+      "release_year": 2011,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "drama",
+        "komediya"
+      ],
+      "countries": [
+        [
+          "FR",
+          "Франция"
+        ]
+      ],
+      "directors": [
+        "Оливье Накаш",
+        "Эрик Толедано"
+      ],
+      "actors": [
+        "Франсуа Клюзе",
+        "Омар Си",
+        "Анн Ле Ни",
+        "Одри Флёро"
+      ],
+      "description": "Состоятельный мужчина после травмы нуждается в помощнике. Неожиданный выбор сотрудника приводит к дружбе двух людей с совершенно разным опытом и отношением к жизни.",
+      "poster_path": "posters/kinopoisk-demo/odin-plyus-odin.jpg",
+      "poster_source": "https://avatars.mds.yandex.net/get-kinopoisk-image/10900341/caf9f155-1a19-42f1-a0f3-9c8773e9083e/600x900",
+      "sources": [
+        "https://www.kinopoisk.ru/film/535341/"
+      ],
+      "seasons": []
+    },
+    {
+      "kinopoisk_id": 370,
+      "slug": "unesennye-prizrakami",
+      "title": "Унесённые призраками",
+      "original_title": "Sen to Chihiro no kamikakushi",
+      "type": "movie",
+      "release_year": 2001,
+      "end_year": null,
+      "age_rating": 12,
+      "genres": [
+        "anime",
+        "animaciya",
+        "fentezi",
+        "priklyucheniya",
+        "semejnyj"
+      ],
+      "countries": [
+        [
+          "JP",
+          "Япония"
+        ]
+      ],
+      "directors": [
+        "Хаяо Миядзаки"
+      ],
+      "actors": [
+        "Руми Хиираги",
+        "Мию Ирино",
+        "Мари Нацуки",
+        "Такаси Наито"
+      ],
+      "description": "Тихиро оказывается в необычном городе, населённом духами. Чтобы помочь родителям и вернуться домой, ей приходится работать, искать союзников и учиться принимать самостоятельные решения.",
+      "poster_path": "posters/kinopoisk-demo/unesennye-prizrakami.jpg",
+      "poster_source": "https://image.tmdb.org/t/p/original/bbXXNVYqab2ASWrcTUzuIAjbacU.jpg",
+      "sources": [
+        "https://www.kinopoisk.ru/film/370/"
+      ],
+      "seasons": []
+    },
+    {
+      "kinopoisk_id": 389,
+      "slug": "leon",
+      "title": "Леон",
+      "original_title": "Léon",
+      "type": "movie",
+      "release_year": 1994,
+      "end_year": null,
+      "age_rating": 18,
+      "genres": [
+        "boevik",
+        "triller",
+        "drama",
+        "kriminal"
+      ],
+      "countries": [
+        [
+          "FR",
+          "Франция"
+        ],
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Люк Бессон"
+      ],
+      "actors": [
+        "Жан Рено",
+        "Натали Портман",
+        "Гари Олдман",
+        "Дэнни Айелло"
+      ],
+      "description": "Замкнутый наёмный убийца даёт приют девочке, потерявшей семью. Их знакомство меняет привычную жизнь обоих и втягивает в противостояние с опасным противником.",
+      "poster_path": "posters/kinopoisk-demo/leon.jpg",
+      "poster_source": "https://cameralabs.org/aeonmedia/zenfoto/12105/88544/leon-professional-leon-the-professional-1994-rezhissjor-lyuk-besson_large.jpg",
+      "sources": [
+        "https://www.kinopoisk.ru/film/389/"
+      ],
+      "seasons": [],
+      "poster_page": "https://cameralabs.org/aeon/kino-1990/foto/88544-leon-leon-the-professional-1994-rezhissjor-lyuk-besson-frantsuzskij-poster-k-filmu-1994-god"
+    },
+    {
+      "kinopoisk_id": 1227803,
+      "slug": "chernobyl",
+      "title": "Чернобыль",
+      "original_title": "Chernobyl",
+      "type": "series",
+      "release_year": 2019,
+      "end_year": 2019,
+      "age_rating": 18,
+      "genres": [
+        "drama",
+        "istoriya"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ],
+        [
+          "GB",
+          "Великобритания"
+        ]
+      ],
+      "directors": [
+        "Йохан Ренк"
+      ],
+      "actors": [
+        "Джаред Харрис",
+        "Стеллан Скарсгард",
+        "Эмили Уотсон",
+        "Джесси Бакли"
+      ],
+      "description": "После аварии на атомной станции учёные, спасатели и работники сталкиваются с последствиями катастрофы. Мини-сериал показывает их решения и трудности установления причин произошедшего.",
+      "poster_path": "posters/kinopoisk-demo/chernobyl.jpg",
+      "poster_source": "https://image.tmdb.org/t/p/w500/y6pe3euPSntjHGCg2750vmtXYC7.jpg",
+      "sources": [
+        "https://www.kinopoisk.ru/series/1227803/",
+        "https://www.kinopoisk.ru/film/1227803/episodes/"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": "Сезон 1",
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "1:23:45",
+              "description": null,
+              "release_date": "2019-05-07"
+            },
+            {
+              "number": 2,
+              "name": "Пожалуйста, сохраняйте спокойствие",
+              "description": null,
+              "release_date": "2019-05-13"
+            },
+            {
+              "number": 3,
+              "name": "Да разверзнется Земля!",
+              "description": null,
+              "release_date": "2019-05-20"
+            },
+            {
+              "number": 4,
+              "name": "Счастье всего человечества",
+              "description": null,
+              "release_date": "2019-05-27"
+            },
+            {
+              "number": 5,
+              "name": "Вечная память",
+              "description": null,
+              "release_date": "2019-06-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kinopoisk_id": 1253633,
+      "slug": "hod-korolevy",
+      "title": "Ход королевы",
+      "original_title": "The Queen's Gambit",
+      "type": "series",
+      "release_year": 2020,
+      "end_year": 2020,
+      "age_rating": 18,
+      "genres": [
+        "drama",
+        "sport"
+      ],
+      "countries": [
+        [
+          "US",
+          "США"
+        ]
+      ],
+      "directors": [
+        "Скотт Фрэнк"
+      ],
+      "actors": [
+        "Аня Тейлор-Джой",
+        "Мариэль Хеллер",
+        "Моусес Ингрэм",
+        "Айла Джонстон"
+      ],
+      "description": "Воспитанница приюта открывает в себе шахматный талант. Путь к международным турнирам требует от неё не только мастерства за доской, но и умения справляться с личными трудностями.",
+      "poster_path": "posters/kinopoisk-demo/hod-korolevy.jpg",
+      "poster_source": "https://www.film.ru/sites/default/files/movies/posters/49600633-1491712.jpg",
+      "sources": [
+        "https://www.kinopoisk.ru/series/1253633/",
+        "https://www.kinopoisk.ru/film/1253633/episodes/"
+      ],
+      "seasons": [
+        {
+          "number": 1,
+          "name": "Сезон 1",
+          "description": null,
+          "episodes": [
+            {
+              "number": 1,
+              "name": "Дебюты",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 2,
+              "name": "Размены",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 3,
+              "name": "Сдвоенные пешки",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 4,
+              "name": "Миттельшпиль",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 5,
+              "name": "Вилка",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 6,
+              "name": "Откладывание партии",
+              "description": null,
+              "release_date": "2020-10-23"
+            },
+            {
+              "number": 7,
+              "name": "Эндшпиль",
+              "description": null,
+              "release_date": "2020-10-23"
+            }
+          ]
+        }
+      ],
+      "poster_page": "https://www.film.ru/serials/hod-korolevy"
+    }
+  ]
+}

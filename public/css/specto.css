@@ -1,0 +1,537 @@
+.badge-rating {
+  color: #fff;
+}
+
+.unavailable-poster { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 20px; background: rgba(206,209,255,.1); line-height: 1.5; overflow-wrap: anywhere; }
+.unavailable-poster small { color: var(--text-muted); }
+.favorite-control { display: flex; align-items: center; }
+.account-list button:disabled, .favorite-control button:disabled, .opinion-form button:disabled { opacity: .55; cursor: wait; }
+.account-form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.account-checkbox { display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1.5; }
+.account-checkbox input { accent-color: #9257ff; width: 18px; height: 18px; }
+.profile-meta { overflow-wrap: anywhere; }
+.cab-top { height: auto; min-height: 180px; }
+.profile-card { min-height: 180px; padding-right: 72px; }
+.account-list--loading { opacity: .75; }
+.avatar img { object-fit: cover; border-radius: 50%; }
+.review-text.account-review-text, .account-review-text { display: block; height: auto; min-height: 40px; line-height: 1.5; -webkit-line-clamp: unset; overflow: visible; overflow-wrap: anywhere; white-space: pre-wrap; }
+.review:has(.account-review-text) { height: auto; min-height: 160px; padding-bottom: 60px; }
+.review:has(.account-review-text) .review-foot { top: auto; bottom: 20px; height: auto; }
+.review-foot .field-hint { margin-top: 0; }
+.review-list > .pagination { margin: 0; }
+.opinion-form { height: auto; }
+.opinion-rating-form, .opinion-comment-form, .opinion-review-summary { width: 100%; min-width: 0; }
+.opinion-comment-form, .opinion-review-summary { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(206, 209, 255, .15); }
+.opinion-comment-form { display: flex; flex-direction: column; }
+.opinion-comment-form .review-input { width: 100%; margin-top: 12px; }
+.opinion-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; }
+.opinion-form .opinion-actions .btn { margin-top: 0; max-width: 100%; }
+.opinion-actions .text-link, .opinion-review-summary .text-link { font-size: 14px; line-height: 1.5; text-align: left; }
+.opinion-review-summary .field-hint { margin-top: 0; margin-bottom: 8px; }
+.opinion-form .opinion-clear { margin-top: 16px; font-size: 14px; }
+.watch-page { display: grid; gap: 20px; padding: 20px 0 60px; }
+.watch-page h1 { font-size: clamp(24px, 4vw, 36px); line-height: 1.3; overflow-wrap: anywhere; }
+.watch-page > .btn { justify-self: start; }
+.watch-player { width: 100%; max-height: 75vh; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); }
+.watch-unavailable { display: grid; justify-items: center; gap: 24px; padding: 60px 20px; text-align: center; line-height: 1.5; border-radius: var(--radius); }
+.watch-unavailable h2 { font-size: 24px; }
+.pagination button { position: relative; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; isolation: isolate; cursor: pointer; }
+.pagination button:hover { opacity: .7; }
+
+.access-error {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 100px 0;
+}
+
+.access-error h1 { font-size: clamp(28px, 4vw, 48px); line-height: 1.2; }
+.access-error p { max-width: 440px; margin: 24px 0 32px; color: var(--text-muted); line-height: 1.6; }
+.access-error-code { font-size: clamp(100px, 22vw, 300px); text-align: center; color: #b08cff; opacity: 0.6; }
+
+.badge-rating--high {
+  background: rgba(46, 184, 92, 0.82);
+}
+
+.badge-rating--good {
+  background: rgba(138, 196, 64, 0.84);
+}
+
+.badge-rating--mid {
+  background: rgba(224, 160, 32, 0.88);
+}
+
+.badge-rating--low {
+  background: rgba(214, 64, 64, 0.88);
+}
+
+.poster-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(160deg, #241338, #120816);
+  color: #f1f1f1;
+  font-size: 72px;
+  font-weight: 600;
+}
+
+.film-poster .poster-fallback {
+  font-size: 96px;
+}
+
+.watch-poster .poster-fallback {
+  font-size: 40px;
+}
+
+form.search,
+.cabinet form {
+  margin: 0;
+}
+
+form.search {
+  border: 0;
+}
+
+button.btn,
+button.icon-btn,
+button.text-link {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button.btn {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+button.icon-btn {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+a.icon-btn,
+a.review-action,
+a.cab-tab {
+  color: inherit;
+  text-decoration: none;
+}
+
+.film-actions .icon-btn--on img {
+  transform: scale(0.47);
+}
+
+.film-actions form,
+.watch-actions form,
+.cab-review-actions form {
+  display: contents;
+}
+
+.field-error {
+  display: block;
+  margin-top: 8px;
+  color: #ffb4c0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.form-status,
+.empty-state,
+.hidden-mark,
+.field-hint {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.field-hint {
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.form-status {
+  margin: 24px 0;
+  color: #d7c6ff;
+}
+
+.empty-state {
+  margin: 24px 0 40px;
+  color: var(--text-muted);
+}
+
+.hidden-mark {
+  color: #ffb4c0;
+}
+
+.text-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #d7c6ff;
+  text-decoration: underline;
+  font: inherit;
+  cursor: pointer;
+}
+
+.settings-card {
+  height: auto;
+  width: 100%;
+  max-width: 708px;
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.account-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  min-width: 0;
+}
+
+.account-settings .settings-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  max-width: none;
+  gap: 20px;
+  margin: 0;
+}
+
+.account-settings .settings-logout {
+  grid-column: 1 / -1;
+}
+
+.account-settings .settings-card > .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.account-settings .field {
+  min-width: 0;
+  margin-top: 0;
+}
+
+.account-settings .field-input {
+  min-width: 0;
+}
+
+.account-settings .settings-card h3 {
+  line-height: 1.3;
+}
+
+.account-settings .btn {
+  justify-self: start;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+.account-settings .field-input[type="file"] {
+  height: auto;
+  min-height: 40px;
+  padding: 4px;
+  font-size: 14px;
+  line-height: 30px;
+}
+
+.account-settings .field-input::file-selector-button {
+  margin-right: 12px;
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: rgba(206, 209, 255, 0.1);
+  box-shadow: var(--rim-soft), var(--edge-soft);
+  color: var(--text);
+  font: inherit;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.account-settings .field-input::file-selector-button:hover {
+  background: rgba(206, 209, 255, 0.22);
+}
+
+.inline-form {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+}
+
+.select--compact {
+  width: 120px;
+}
+
+.season-list { display: grid; gap: 16px; margin: 48px 0; min-width: 0; }
+.season-list > .film-block-title { margin: 0 0 8px; }
+.season-block { padding: 0; border-radius: var(--radius); background: rgba(206,209,255,.04); box-shadow: var(--light-soft); overflow: hidden; min-width: 0; }
+.season-summary { display: flex; align-items: center; gap: 16px; padding: 24px; cursor: pointer; list-style: none; }
+.season-summary::-webkit-details-marker { display: none; }
+.season-summary::marker { content: ''; }
+.season-summary:hover { background: rgba(206,209,255,.06); }
+.season-summary:focus-visible { outline: 2px solid #b08cff; outline-offset: -4px; border-radius: var(--radius); }
+.season-block[open] > .season-summary { border-bottom: 1px solid rgba(206,209,255,.1); }
+.season-caption { display: grid; gap: 6px; min-width: 0; flex: 1; }
+.season-block h3 { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4; }
+.season-subtitle { font-size: 13px; font-weight: 400; line-height: 1.5; color: var(--text-muted); overflow-wrap: anywhere; }
+.season-count { flex-shrink: 0; padding: 8px 12px; border-radius: 10px; background: rgba(206,209,255,.08); box-shadow: var(--rim-soft); font-size: 12px; line-height: 1.4; color: var(--text-muted); }
+.season-chevron { width: 14px; height: 8px; flex-shrink: 0; opacity: .75; transition: transform .2s; }
+.season-block[open] .season-chevron { transform: rotate(180deg); }
+.season-description { padding: 20px 24px 0; color: var(--text-muted); font-size: 14px; line-height: 1.6; }
+.season-block .season-episodes { display: grid; gap: 8px; margin: 0; padding: 16px; list-style: none; }
+.season-block li { display: block; min-width: 0; }
+.episode-row { display: grid; grid-template-columns: 36px minmax(0,1fr) 40px; gap: 16px; align-items: center; padding: 14px 16px; border-radius: 10px; background: rgba(206,209,255,.04); transition: background .2s; }
+.episode-row:hover, .episode-row:focus-visible { background: rgba(176,140,255,.12); }
+.episode-row:focus-visible { outline: 2px solid #b08cff; outline-offset: -2px; }
+.episode-number { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; box-shadow: var(--rim-soft); background: rgba(206,209,255,.06); color: var(--text-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.episode-info { display: grid; gap: 6px; min-width: 0; }
+.episode-name { font-size: 15px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
+.episode-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--text-muted); font-size: 12px; line-height: 1.5; }
+.episode-play.icon-btn { display: grid; place-items: center; width: 40px; height: 40px; }
+.episode-play.icon-btn img { width: 20px; height: 20px; }
+
+.watch-title a,
+.settings-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.field-input[type="file"] {
+  padding: 8px 12px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.hero-title,
+.film-title,
+.section-head h2,
+.watch-title,
+.promo-text h2 {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.section-head h2,
+.film-title {
+  line-height: 1.25;
+}
+
+.watch-title {
+  line-height: 1.3;
+  padding-right: 110px;
+}
+
+.hero-desc,
+.promo-text p,
+.footer-brand p {
+  line-height: 1.4;
+}
+
+.film-desc,
+.review-text {
+  overflow: hidden;
+}
+
+.review-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-height: 20px;
+  height: 40px;
+}
+
+.film-desc {
+  width: auto;
+  max-width: 697px;
+  height: auto;
+  line-height: 1.45;
+}
+
+.chip,
+.chip--wide,
+.genre,
+.genre--wide,
+.tag {
+  width: auto;
+}
+
+.chip {
+  min-width: 59px;
+  padding: 0 12px;
+}
+
+.chip--wide {
+  min-width: 67px;
+}
+
+.genre {
+  min-width: 104px;
+  padding: 0 16px;
+}
+
+.genre--wide {
+  min-width: 188px;
+}
+
+.tag {
+  min-width: 84px;
+  padding: 0 10px;
+}
+
+.film-chips,
+.film-genres,
+.film-actions,
+.watch-tags {
+  flex-wrap: wrap;
+}
+
+.watch-list,
+.cab-tabs {
+  width: min(1020px, 100%);
+}
+
+.cab-tabs {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  height: auto;
+  min-height: 40px;
+}
+
+.cab-tab,
+.cab-tab.btn {
+  width: auto;
+  min-width: 0;
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+.watch {
+  height: auto;
+  min-height: 200px;
+}
+
+.review-form,
+.review-input,
+.hero-desc,
+.promo-text,
+.promo-text p {
+  max-width: 100%;
+}
+
+.season-block li {
+  align-items: baseline;
+}
+
+.season-block li span:first-child {
+  min-width: 0;
+}
+
+.sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: -36px 0 40px;
+}
+
+.sort-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 18px;
+  border-radius: 30px;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(206, 209, 255, 0.08);
+  box-shadow: var(--rim-soft), var(--edge-soft);
+}
+
+.sort-btn.is-active {
+  background: rgba(206, 209, 255, 0.22);
+}
+
+.filters {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  height: auto;
+}
+
+
+.catalog-filter-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.catalog-filter-actions a { color: rgba(255,255,255,.75); font-size: 14px; }
+.catalog-filter-actions a:hover { color: #fff; }
+
+
+/* Shared arrow and text spacing for all single-value dropdowns. */
+select:not([multiple]):not([size]),
+select:not([multiple])[size="1"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url('../assets/icons/chevron-down.svg');
+  background-repeat: no-repeat;
+  background-position: right var(--select-arrow-inset, 14px) center;
+  background-size: var(--select-arrow-width, 12px) auto;
+  padding-right: calc(var(--select-arrow-inset, 14px) + var(--select-arrow-width, 12px) + var(--select-arrow-gap, 12px));
+  font-family: var(--font);
+  color-scheme: dark;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.select-icon { display: none; }
+select:disabled { cursor: default; }
+
+/* Keep the poster link and its favorite action as separate click targets. */
+.poster-link { display: block; width: 100%; height: 100%; border-radius: inherit; }
+.poster-play { pointer-events: auto; }
+.poster-play:focus-visible { outline: 2px solid #b08cff; outline-offset: 3px; }
+.poster-link > img { width: 100%; height: 100%; object-fit: cover; }
+.similar .poster-link > img { object-position: center bottom; }
+.favorite-control--poster .poster-fav { border: 0; cursor: pointer; }
+.poster:has(:focus-visible) .poster-fav,
+.poster:has(:focus-visible) .poster-shade,
+.poster:has(:focus-visible) .poster-copy,
+.poster:has(:focus-visible) .poster-play { opacity: 1; }
+.poster:has(:focus-visible) .badge-new { opacity: 0; }
+.poster-fav:focus-visible { outline: 2px solid #b08cff; outline-offset: 3px; }
+.poster-link:focus-visible { outline: 2px solid #b08cff; outline-offset: -3px; }
+
+.rating-actions { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.rating-score-field { display: grid; gap: 8px; flex: 0 0 120px; min-width: 0; }
+.rating-actions .btn { max-width: 100%; margin-top: 0; }
+
+.ratings-list, .account-reviews-list, .account-continue-list { width: 100%; max-width: none; }
+.account-media-card .watch-body { display: grid; align-content: start; gap: 16px; }
+.account-media-card .watch-poster { height: auto; min-height: 160px; align-self: stretch; }
+.account-media-card .watch-title { padding-right: 0; }
+.account-media-card .watch-tags { margin-top: 0; gap: 8px; }
+.account-media-card .tag { width: auto; height: auto; min-height: 24px; max-width: 100%; padding: 4px 10px; font-size: 13px; white-space: normal; line-height: 1.4; text-align: center; }
+.account-media-card .watch-desc { margin-top: 0; font-size: 14px; line-height: 1.5; }
+
+.rating-score-field > .filter-label { padding-left: 0; font-size: 14px; line-height: 20px; white-space: nowrap; }
+
+.rating-actions button:disabled { cursor: not-allowed; }
+.rating-actions .btn:disabled:hover { transform: none; }
+
+.account-review-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; color: var(--text-muted); font-size: 12px; line-height: 1.5; }
+.account-review-meta .hidden-mark { margin: 0; padding: 0; }
+.account-review-edit { display: grid; gap: 12px; min-width: 0; }
+.account-review-edit .field-hint { margin: 0; }
+.account-review-input { height: auto; min-height: 140px; padding: 12px 16px; resize: vertical; line-height: 1.5; }
+.account-review-card .account-form-actions .btn { max-width: 100%; }
+/* The editor occupies its own row; the media row never changes when it opens. */
+.account-review-card { display: grid; grid-template-columns: 128px minmax(0, 1fr); column-gap: 40px; row-gap: 20px; }
+.account-review-card > .watch-body { grid-column: 2; grid-row: 1; }
+.account-review-card .watch-poster { position: relative; min-height: 160px; }
+.account-review-card .watch-poster > img,
+.account-review-card .watch-poster > .poster-fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
+.account-review-card > .account-review-edit { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid rgba(206,209,255,.12); }

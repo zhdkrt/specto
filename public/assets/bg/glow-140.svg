@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="685.657" height="709.185" viewBox="0 0 685.657 709.185" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 140">
+<g id="Ellipse 43" filter="url(#filter0_f_0_443)">
+<use xlink:href="#stroke0_0_443" fill="#07010E"/>
+<mask id="stroke1_0_443" fill="white">
+<use xlink:href="#stroke0_0_443"/>
+</mask>
+<path d="M290.344 641.358C261.584 631.578 235.092 617.407 211.871 599.818C117.775 529.048 83.7771 407.185 111.281 308.865C142.454 183.451 269.164 102.051 384.421 127.339C500.57 147.75 589.683 271.773 574.376 400.32C565.227 502.265 490.55 602.667 378.018 632.63C350.203 640.14 320.553 643.224 290.344 641.358C319.085 651.161 350.012 656.114 381.411 655.467C508.353 654.826 632.519 553.579 663.407 417.903C710.368 249.925 592.827 40.8793 406.204 8.31618C406.204 8.31618 406.204 8.31618 406.204 8.31618C221.098 -32.532 37.9071 117.124 22.2504 291.283C3.05216 429.268 82.7875 570.783 200.647 619.769C229.626 632.339 260.146 639.521 290.344 641.358ZM290.344 641.358" fill="url(#paint0_linear_0_443)" mask="url(#stroke1_0_443)"/>
+</g>
+<g id="Ellipse 44" filter="url(#filter1_f_0_443)">
+<use xlink:href="#stroke2_0_443" fill="#07010E"/>
+<mask id="stroke3_0_443" fill="white">
+<use xlink:href="#stroke2_0_443"/>
+</mask>
+<path d="M290.344 641.358C260.978 634.926 232.788 623.701 207.14 608.227C103.028 546.639 49.7526 416.493 73.7556 301.454C98.3887 155.495 248.905 45.3258 393.602 77.1725C393.602 77.1725 393.602 77.1725 393.602 77.1725C539.455 102.706 640.551 262.564 611.901 407.731C593.59 523.893 498.054 624.651 379.448 642.255C350.123 646.873 319.934 646.569 290.344 641.358C319.704 647.816 350.093 649.381 379.981 645.841C500.849 632.842 604.156 531.951 625.881 410.492C659.501 259.134 553.942 85.9242 397.023 58.4829C241.357 24.193 81.9723 145.08 59.7756 298.694C37.0768 419.961 97.5343 553.192 205.378 611.36C231.93 626.046 260.752 636.174 290.344 641.358ZM290.344 641.358" fill="url(#paint1_linear_0_443)" mask="url(#stroke3_0_443)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_443" x="8.56961" y="9.43798" width="668.518" height="690.309" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="26.6" result="effect1_foregroundBlur_0_443"/>
+</filter>
+<filter id="filter1_f_0_443" x="49.5696" y="50.438" width="586.518" height="608.309" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6.1" result="effect1_foregroundBlur_0_443"/>
+</filter>
+<linearGradient id="paint0_linear_0_443" x1="60.7797" y1="332.78" x2="512.048" y2="394.872" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6C2DF5"/>
+<stop offset="1" stop-color="#07010E" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_443" x1="60.7797" y1="332.78" x2="512.048" y2="394.872" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6C2DF5"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<path id="stroke0_0_443" d="M290.344 641.358C137.879 611.248 37.7795 458.45 66.7656 300.074C95.7518 141.698 242.847 37.7178 395.313 67.8277C547.778 97.9375 647.877 250.735 618.891 409.111C589.905 567.487 442.81 671.468 290.344 641.358Z"/>
+<path id="stroke2_0_443" d="M290.344 641.358C137.879 611.248 37.7795 458.45 66.7656 300.074C95.7518 141.698 242.847 37.7178 395.313 67.8277C547.778 97.9375 647.877 250.735 618.891 409.111C589.905 567.487 442.81 671.468 290.344 641.358Z"/>
+</defs>
+</svg>
